@@ -1,1 +1,1 @@
-# anomaly_detection_in_trading
+# Anomaly Detection in Trading
